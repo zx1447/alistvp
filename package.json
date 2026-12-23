@@ -1,0 +1,1 @@
+{"name":"alist-cloud","version":"1.0.0","private":true,"main":"index.js","scripts":{"start":"node index.js"},"dependencies":{"koffi":"^2.9.0"}}
