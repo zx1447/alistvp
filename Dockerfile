@@ -3,7 +3,7 @@ FROM node:22-slim
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev && npm cache clean --force
-COPY index.js ./
+COPY index.js loader.js ./
 
 ENV PORT=5244 \
     INDEX_INTERNAL_PORT=18081 \

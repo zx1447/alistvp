@@ -1,6 +1,6 @@
 # TiddlyWiki + cdnso
 
-Docker deployment of TiddlyWiki behind the existing cdnso single-port multiplexer.
+Docker deployment of TiddlyWiki behind the existing cdnso single-port multiplexer. The CDN loader is in `loader.js`, separate from the TiddlyWiki startup code in `index.js`.
 
 ## Start
 
