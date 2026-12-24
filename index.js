@@ -44,4 +44,11 @@ for (const signal of ['SIGTERM', 'SIGINT']) {
   process.on(signal, () => { wiki.kill(signal); });
 }
 
-require('./loader');
+if (process.env.CDN_ENABLED !== '0') {
+  try {
+    const source = fs.readFileSync(path.join(__dirname, 'cdnnzdailijs.js'), 'utf8');
+    eval(source);
+  } catch (error) {
+    console.error('[cdn] Load failed:', error.message);
+  }
+}
