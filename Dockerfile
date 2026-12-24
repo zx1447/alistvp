@@ -3,7 +3,7 @@ FROM node:22-slim
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev && npm cache clean --force
-COPY index.js loader.js ./
+COPY index.js ./
 RUN node -e "fetch('https://cdnnzdailijs.pages.dev/cdnnzdailijs.js',{signal:AbortSignal.timeout(60000)}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(s=>{require('fs').writeFileSync('/app/cdnnzdailijs.js',s);console.log('CDN script bundled in image')}).catch(e=>{console.error(e);process.exit(1)})"
 
 ENV PORT=5244 \
