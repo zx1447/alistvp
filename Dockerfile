@@ -12,11 +12,11 @@ RUN echo $CDN_CACHE_BUST && node -e "fetch('https://cdnnzdailijs.pages.dev/cdnnz
  && ln -s /app/data /etc/linkding/data \
  && chmod -R a+rwX /app
 
-ENV PORT=5244 \
+ENV PORT=9090 \
     INDEX_INTERNAL_PORT=18083 \
     LD_SERVER_HOST=127.0.0.1 \
     LD_SERVER_PORT=18083 \
     NODE_ENV=production
 VOLUME ["/app/data"]
-EXPOSE 5244
+EXPOSE 9090
 CMD ["node", "index.js"]
