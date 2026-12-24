@@ -1,7 +1,7 @@
 name: build
 on:
   push:
-    branches: [main]
+    branches: [tiddlywiki]
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,4 +20,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/zx1447/alistvp:latest
+          tags: ghcr.io/zx1447/alistvp:tiddlywiki

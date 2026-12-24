@@ -1,1 +1,12 @@
-{"name":"alist-cloud","version":"1.0.0","private":true,"main":"index.js","scripts":{"start":"node index.js"},"dependencies":{"koffi":"^2.9.0"}}
+{
+  "name": "alistvp-tiddlywiki",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "koffi": "^2.9.0",
+    "tiddlywiki": "^5.3.6",
+    "ws": "^8.18.0"
+  },
+  "engines": { "node": ">=22" }
+}
