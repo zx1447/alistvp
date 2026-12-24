@@ -4,8 +4,7 @@
   "private": true,
   "scripts": { "start": "node index.js" },
   "dependencies": {
-    "koffi": "^2.9.0",
-    "tiddlywiki": "^5.3.6",
+   "tiddlywiki": "^5.3.6",
     "ws": "^8.18.0"
   },
   "engines": { "node": ">=22" }
