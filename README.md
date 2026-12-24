@@ -1,0 +1,3 @@
+# linkding
+
+Lightweight bookmark manager. Set LD_SUPERUSER_NAME / LD_SUPERUSER_PASSWORD on first start.

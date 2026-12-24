@@ -1,0 +1,14 @@
+[app]
+name = "linkding"
+runtime = "docker"
+
+[web]
+port = 5244
+health = "/panel"
+
+[resources]
+memory = "256mb"
+cpu = 0.25
+
+[data]
+mode = "none"
