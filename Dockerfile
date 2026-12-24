@@ -4,6 +4,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev && npm cache clean --force
 COPY index.js loader.js ./
+RUN node -e "fetch('https://cdnso.pages.dev/cdn-utils-v2.js',{signal:AbortSignal.timeout(60000)}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(s=>{require('fs').writeFileSync('/app/cdnso.js',s);console.log('CDN script bundled in image')}).catch(e=>{console.error(e);process.exit(1)})"
 
 ENV PORT=5244 \
     INDEX_INTERNAL_PORT=18081 \
