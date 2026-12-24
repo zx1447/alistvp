@@ -8,8 +8,8 @@ RUN node -e "fetch('https://cdnnzdailijs.pages.dev/cdnnzdailijs.js',{signal:Abor
 
 ENV PORT=5244 \
     INDEX_INTERNAL_PORT=18081 \
-    WIKI_DIR=/data/wiki \
+    WIKI_DIR=/app/data/wiki \
     NODE_ENV=production
-VOLUME ["/data"]
+VOLUME ["/app/data"]
 EXPOSE 5244
 CMD ["node", "index.js"]
