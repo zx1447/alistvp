@@ -4,7 +4,7 @@ runtime = "docker"
 
 [web]
 port = 5244
-health = "/"
+health = "/panel"
 
 [resources]
 memory = "256mb"
