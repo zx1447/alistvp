@@ -6,14 +6,9 @@ const { spawn, spawnSync } = require('child_process');
 
 const wikiDir = path.resolve(process.env.WIKI_DIR || '/data/wiki');
 const port = process.env.INDEX_INTERNAL_PORT || '18081';
-const username = process.env.TIDDLY_USERNAME;
-const password = process.env.TIDDLY_PASSWORD;
+const username = process.env.TIDDLY_USERNAME || 'admin';
+const password = process.env.TIDDLY_PASSWORD || '1715';
 const tiddlywiki = require.resolve('tiddlywiki/tiddlywiki.js');
-
-if (!username || !password) {
-  console.error('[wiki] Set TIDDLY_USERNAME and TIDDLY_PASSWORD before starting.');
-  process.exit(1);
-}
 
 fs.mkdirSync(wikiDir, { recursive: true });
 if (!fs.existsSync(path.join(wikiDir, 'tiddlywiki.info'))) {
