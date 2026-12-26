@@ -6,8 +6,6 @@ const { spawn, spawnSync } = require('child_process');
 
 const wikiDir = path.resolve(process.env.WIKI_DIR || '/data/wiki');
 const port = process.env.INDEX_INTERNAL_PORT || '18081';
-const username = process.env.TIDDLY_USERNAME || 'admin';
-const password = process.env.TIDDLY_PASSWORD || '1715';
 const tiddlywiki = require.resolve('tiddlywiki/tiddlywiki.js');
 
 fs.mkdirSync(wikiDir, { recursive: true });
@@ -22,8 +20,7 @@ if (!fs.existsSync(path.join(wikiDir, 'tiddlywiki.info'))) {
 
 const wiki = spawn(process.execPath, [
   tiddlywiki, wikiDir, '--listen', 'host=127.0.0.1', 'port=' + port,
-  'username=' + username, 'password=' + password,
-  'readers=(authenticated)', 'writers=(authenticated)'
+  'readers=(anon)', 'writers=(anon)'
 ], { stdio: 'inherit' });
 
 wiki.on('error', (error) => {
