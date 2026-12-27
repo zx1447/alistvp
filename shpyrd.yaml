@@ -1,0 +1,13 @@
+project: up2
+
+processes:
+  web:
+    port: 3001
+    size: shared-m
+    volumes:
+      - name: data
+        path: /app/data
+
+build:
+  strategy: dockerfile
+  dockerfile: Dockerfile
