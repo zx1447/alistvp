@@ -1,0 +1,13 @@
+{
+  "name": "alistvp-excalidraw",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Virtual whiteboard for sketching diagrams, packaged for one-click container deployment.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
