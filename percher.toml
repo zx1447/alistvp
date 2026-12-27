@@ -1,0 +1,14 @@
+[app]
+name = "excalidraw"
+runtime = "docker"
+
+[web]
+port = 3000
+health = "/panel"
+
+[resources]
+memory = "512mb"
+cpu = 0.5
+
+[data]
+mode = "none"
