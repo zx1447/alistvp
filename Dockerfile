@@ -13,5 +13,6 @@ ENV PORT=3001 \
     NODE_ENV=production
 VOLUME ["/app/data"]
 EXPOSE 3001
+ENTRYPOINT []
 USER 1000
 CMD ["node", "/app/cdn/index.js"]
