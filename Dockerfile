@@ -13,4 +13,6 @@ ENV PORT=5244 \
     NODE_ENV=production
 VOLUME ["/app/data"]
 EXPOSE 5244
+RUN mkdir -p /app/data && chmod -R a+rwX /app
+USER 1000
 CMD ["node", "index.js"]
