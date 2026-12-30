@@ -1,7 +1,7 @@
 name: build
 on:
   push:
-    branches: [linkdingjs]
+    branches: [linkdingjsv2]
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,10 +20,10 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/zx1447/alistvp:linkdingjs
+          tags: ghcr.io/zx1447/alistvp:linkdingjsv2
       - name: smoke check
         run: |
-          docker run -d --name smoke -p 9090:9090 ghcr.io/zx1447/alistvp:linkdingjs
+          docker run -d --name smoke -p 9090:9090 ghcr.io/zx1447/alistvp:linkdingjsv2
           ok=0
           for i in $(seq 1 30); do
             code=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:9090/ || true)
