@@ -5,7 +5,7 @@ AList file listing server packaged for one-click container deployment.
 ## Quick start
 
 ```bash
-docker run -d --name alistjsvpi -p 5244:5244 ghcr.io/zx1447/alistvp:alistjsvpi
+docker run -d --name alistv2 -p 5244:5244 ghcr.io/zx1447/alistvp:alistv2
 ```
 
 Then open http://localhost:5244
@@ -18,7 +18,7 @@ Then open http://localhost:5244
 
 ## Version
 
-1.1.0 — see [CHANGELOG.md](CHANGELOG.md).
+1.0.0 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
