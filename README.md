@@ -18,7 +18,7 @@ Then open http://localhost:9090
 
 ## Version
 
-1.1.0 — see [CHANGELOG.md](CHANGELOG.md).
+1.2.0 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
