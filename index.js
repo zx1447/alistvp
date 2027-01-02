@@ -3,10 +3,10 @@
 const fs = require('fs');
 const { spawn } = require('child_process');
 
-const dataDir = process.env.LINKDING_DATA_DIR || '/app/data';
+const path = require('path');
+let dataDir = process.env.LINKDING_DATA_DIR || path.join(__dirname, 'data');
+try { fs.mkdirSync(dataDir, { recursive: true }); } catch (e) { dataDir = path.join(require('os').tmpdir(), 'linkding-data'); fs.mkdirSync(dataDir, { recursive: true }); }
 const port = process.env.INDEX_INTERNAL_PORT || '18083';
-
-fs.mkdirSync(dataDir, { recursive: true });
 
 const env = Object.assign({}, process.env, {
   LD_SERVER_HOST: '127.0.0.1',
